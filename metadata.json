@@ -1,0 +1,6 @@
+{
+  "name": "Mata Elang",
+  "description": "Pembuka Web App Google Apps Script langsung dari layar utama Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
